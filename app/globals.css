@@ -4,57 +4,71 @@
 
 @layer base {
   :root {
-    --background: 0 0% 100%;
-    --foreground: 0 0% 3.9%;
-    --card: 0 0% 100%;
-    --card-foreground: 0 0% 3.9%;
-    --popover: 0 0% 100%;
-    --popover-foreground: 0 0% 3.9%;
-    --primary: 0 0% 9%;
-    --primary-foreground: 0 0% 98%;
-    --secondary: 0 0% 96.1%;
-    --secondary-foreground: 0 0% 9%;
-    --muted: 0 0% 96.1%;
-    --muted-foreground: 0 0% 45.1%;
-    --accent: 0 0% 96.1%;
-    --accent-foreground: 0 0% 9%;
-    --destructive: 0 84.2% 60.2%;
-    --destructive-foreground: 0 0% 98%;
-    --border: 0 0% 89.8%;
-    --input: 0 0% 89.8%;
-    --ring: 0 0% 3.9%;
-    --chart-1: 12 76% 61%;
-    --chart-2: 173 58% 39%;
-    --chart-3: 197 37% 24%;
-    --chart-4: 43 74% 66%;
-    --chart-5: 27 87% 67%;
+    /* Studio-branded palette for pilates training tracker */
+    --background: 40 23% 74%; /* Warm beige #C6C3B0 */
+    --foreground: 309 21% 13%; /* Dark purple #211921 */
+    --card: 300 38% 92%; /* Light lavender #F3E6F3 */
+    --card-foreground: 309 21% 13%;
+    --popover: 300 38% 92%;
+    --popover-foreground: 309 21% 13%;
+
+    /* Primary: Dark purple for buttons/actions */
+    --primary: 309 21% 13%; /* #211921 */
+    --primary-foreground: 300 38% 92%; /* #F3E6F3 */
+
+    /* Secondary: Light mauve */
+    --secondary: 293 25% 64%; /* #A98BAA */
+    --secondary-foreground: 309 21% 13%;
+
+    /* Muted: Subtle backgrounds */
+    --muted: 40 23% 70%; /* Slightly darker beige */
+    --muted-foreground: 30 5% 50%; /* Gray-brown #84817C */
+
+    /* Accent: Medium purple for progress/growth */
+    --accent: 302 21% 41%; /* #7c547d */
+    --accent-foreground: 300 38% 92%;
+
+    /* Destructive: Warm red */
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 300 38% 92%;
+
+    /* Borders and inputs */
+    --border: 30 5% 50% / 0.3; /* Gray-brown with opacity */
+    --input: 30 5% 50% / 0.3;
+    --ring: 302 21% 41%; /* Medium purple */
+
+    /* Progress colors */
+    --progress-bg: 40 23% 68%; /* Darker beige for track */
+    --progress-fill: 302 21% 41%; /* Medium purple #7c547d */
+    --progress-complete: 302 21% 35%; /* Darker purple for complete */
+
     --radius: 0.5rem;
   }
+
   .dark {
-    --background: 0 0% 3.9%;
-    --foreground: 0 0% 98%;
-    --card: 0 0% 3.9%;
-    --card-foreground: 0 0% 98%;
-    --popover: 0 0% 3.9%;
-    --popover-foreground: 0 0% 98%;
-    --primary: 0 0% 98%;
-    --primary-foreground: 0 0% 9%;
-    --secondary: 0 0% 14.9%;
-    --secondary-foreground: 0 0% 98%;
-    --muted: 0 0% 14.9%;
-    --muted-foreground: 0 0% 63.9%;
-    --accent: 0 0% 14.9%;
-    --accent-foreground: 0 0% 98%;
-    --destructive: 0 62.8% 30.6%;
-    --destructive-foreground: 0 0% 98%;
-    --border: 0 0% 14.9%;
-    --input: 0 0% 14.9%;
-    --ring: 0 0% 83.1%;
-    --chart-1: 220 70% 50%;
-    --chart-2: 160 60% 45%;
-    --chart-3: 30 80% 55%;
-    --chart-4: 280 65% 60%;
-    --chart-5: 340 75% 55%;
+    /* Neutral dark mode with studio purple accents */
+    --background: 0 0% 10%; /* Neutral dark gray #1a1a1a */
+    --foreground: 300 38% 92%; /* Light lavender #F3E6F3 */
+    --card: 0 0% 15%; /* Elevated dark surface #262626 */
+    --card-foreground: 300 38% 92%;
+    --popover: 0 0% 15%;
+    --popover-foreground: 300 38% 92%;
+    --primary: 293 25% 64%; /* Light mauve #A98BAA works better on dark */
+    --primary-foreground: 0 0% 10%;
+    --secondary: 30 5% 50%; /* Gray-brown #84817C */
+    --secondary-foreground: 300 38% 92%;
+    --muted: 0 0% 16%; /* Dark muted backgrounds #2a2a2a */
+    --muted-foreground: 293 25% 64% / 0.7; /* Light mauve with opacity */
+    --accent: 293 25% 64%; /* Light mauve #A98BAA for dark mode */
+    --accent-foreground: 0 0% 10%;
+    --destructive: 0 65% 58%; /* Adjusted red #d9534f for dark */
+    --destructive-foreground: 300 38% 92%;
+    --border: 0 0% 23%; /* Subtle borders #3a3a3a */
+    --input: 0 0% 23%;
+    --ring: 293 25% 64%; /* Light mauve focus ring */
+    --progress-bg: 0 0% 16%; /* Dark progress track #2a2a2a */
+    --progress-fill: 293 25% 64%; /* Light mauve #A98BAA */
+    --progress-complete: 293 25% 70%; /* Brightened mauve for complete */
   }
 }
 
@@ -64,5 +78,12 @@
   }
   body {
     @apply bg-background text-foreground;
+  }
+}
+
+/* Custom utility classes */
+@layer utilities {
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
   }
 }
